@@ -35,7 +35,12 @@ Table of Contents
 ---
 
 ### To-do List
-1. 
+
+####UI Part
+1. Landing page - done
+2. Log in page - done
+3. Create account page - done
+4. scoreboard page - done
 
 [Back to top ^](#)
 ---
