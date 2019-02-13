@@ -2,7 +2,7 @@ Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
     * [App Mechanics](#app-mechanics)
-
+  * [TO-DO list](#to-do)
   * [Technical](#technical)
     * [Scenes](#scenes)
     * [Controls/Input](#controlsinput)
@@ -32,6 +32,11 @@ Table of Contents
 
 [Back to top ^](#)
 
+---
+
+### to-do
+
+[Back to top ^](#)
 ---
 
 ### MVP Milestones
