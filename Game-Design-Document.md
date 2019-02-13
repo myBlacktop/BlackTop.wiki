@@ -3,6 +3,8 @@ Table of Contents
     * [Objective](#objective)
     * [App Mechanics](#app-mechanics)
   * [TO-DO list](#to-do)
+    * [UI Part](#UIPart)
+    * [Coding Part](#CodingPart)
   * [Technical](#technical)
     * [Scenes](#scenes)
     * [Controls/Input](#controlsinput)
@@ -36,11 +38,13 @@ Table of Contents
 
 ### To-do List
 
-#### UI Part
+#### UIPart
 1. Landing page - done
 2. Log in page - done
 3. Create account page - done
 4. scoreboard page - done
+
+#### CodingPart
 
 [Back to top ^](#)
 ---
